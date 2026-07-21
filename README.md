@@ -5,9 +5,8 @@ Meant to be used with:<br>
 <code>tf_hud_target_id_disable_floating_health 1</code><br>
 ...although it will work either way.
 
-Special Thanks:
-TopHatCat - Working on the mainmenu
-
+Special Thanks:<br>
+TopHatCat - Working on the mainmenu<br>
 Wali - fixing notification bug
 
 ## Previews
