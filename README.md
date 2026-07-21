@@ -1,8 +1,8 @@
 # PHUD
 Hud by Pickleknotts -- based on m0rehud.
 
-Meant to be used with:
-<code>tf_hud_target_id_disable_floating_health 1</code>
+Meant to be used with:<br>
+<code>tf_hud_target_id_disable_floating_health 1</code><br>
 ...although it will work either way.
 
 Special Thanks:
