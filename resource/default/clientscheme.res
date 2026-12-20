@@ -778,7 +778,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2"
+				"name"		"LEMON MILK Medium"
 				"tall"		"24"
 				"tall_lodef"	"80"
 				"weight"	"500"
@@ -788,7 +788,7 @@ Scheme
 			}
 			"2"
 			{
-				"name"		"TF2"
+				"name"		"LEMON MILK Medium"
 				"tall"		"32"
 				"tall_hidef"	"120"
 				"weight"	"500"
@@ -798,7 +798,7 @@ Scheme
 			}
 			"3"
 			{
-				"name"		"TF2"
+				"name"		"LEMON MILK Medium"
 				"tall"		"44"
 				"weight"	"500"
 				"additive"	"0"
@@ -807,7 +807,7 @@ Scheme
 			}
 			"4"
 			{
-				"name"		"TF2"
+				"name"		"LEMON MILK Medium"
 				"tall"		"48"
 				"weight"	"500"
 				"additive"	"0"
@@ -816,7 +816,7 @@ Scheme
 			}
 			"5"
 			{
-				"name"		"TF2"
+				"name"		"LEMON MILK Medium"
 				"tall"		"52"
 				"weight"	"500"
 				"additive"	"0"
@@ -828,7 +828,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
+				"name"		"LEMON MILK Bold"
 				"tall"		"44"
 				"tall_lodef"	"52"
 				"weight"	"500"
@@ -841,7 +841,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
+				"name"		"LEMON MILK Bold"
 				"tall"		"35"
 				"tall_lodef"	"40"
 				"weight"	"500"
@@ -854,7 +854,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2"
+				"name"		"LEMON MILK Medium"
 				"tall"		"36"
 				"tall_hidef"	"48"
 				"weight"	"500"
@@ -866,7 +866,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2"
+				"name"		"LEMON MILK Medium"
 				"tall"		"30"
 				"weight"	"500"
 				"additive"	"0"
@@ -877,7 +877,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
+				"name"		"LEMON MILK Bold"
 				"tall"		"30"
 				"weight"	"500"
 				"additive"	"0"
@@ -888,7 +888,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2"
+				"name"		"LEMON MILK Medium"
 				"tall"		"24"
 				"tall_lodef"		"28"
 				"weight"	"500"
@@ -911,7 +911,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
+				"name"		"LEMON MILK Bold"
 				"tall"		"24"
 				"weight"	"500"
 				"additive"	"0"
@@ -922,7 +922,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
+				"name"		"LEMON MILK Bold"
 				"tall"		"18"
 				"weight"	"500"
 				"additive"	"0"
@@ -946,7 +946,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Secondary"
+				"name"		"LEMON MILK regular"
 				"tall"		"18"
 				"tall_hidef"	"24"
 				"tall_lodef"	"20"
@@ -959,7 +959,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Secondary"
+				"name"		"LEMON MILK Medium"
 				"tall"		"14"
 				"tall_lodef"	"16"
 				"weight"	"500"
@@ -971,7 +971,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
+				"name"		"LEMON MILK Bold"
 				"tall"		"16"
 				"weight"	"500"
 				"additive"	"0"
@@ -982,7 +982,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
+				"name"		"LEMON MILK Bold"
 				"tall"		"14"
 				"weight"	"500"
 				"additive"	"0"
@@ -993,7 +993,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
+				"name"		"LEMON MILK Bold"
 				"tall"		"14"
 				"weight"	"500"
 				"additive"	"0"
@@ -1005,7 +1005,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Secondary"
+				"name"		"LEMON MILK Medium"
 				"tall"		"11"
 				"weight"	"500"
 				"additive"	"0"
@@ -1016,7 +1016,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Secondary"
+				"name"		"LEMON MILK Medium"
 				"tall"		"11"
 				"weight"	"500"
 				"additive"	"0"
@@ -1028,7 +1028,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
+				"name"		"LEMON MILK Bold"
 				"tall"		"11"
 				"weight"	"500"
 				"additive"	"0"
@@ -2149,7 +2149,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
+				"name"		"LEMON MILK Bold"
 				"tall"		"36"
 				"weight"	"500"
 				"additive"	"0"
